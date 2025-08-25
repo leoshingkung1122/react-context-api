@@ -2,8 +2,11 @@ import { useNavigate } from "react-router-dom";
 import AppHeader from "../components/AppHeader";
 import products from "../data/products.js";
 
+
 function HomePage() {
   const navigate = useNavigate();
+
+
   return (
     <div>
       <div className="app-wrapper">
@@ -12,10 +15,10 @@ function HomePage() {
       <div className="product-list">
         {products.map((product) => {
           return (
-            <div className="product">
+            <div className="product" key={product.id}>
               <div className="product-preview">
                 <img
-                  src="https://via.placeholder.com/250/250"
+                  src="https://placehold.co/250x250"
                   alt="some product"
                   width="250"
                   height="250"
